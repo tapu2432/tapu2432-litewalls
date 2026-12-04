@@ -1,0 +1,6 @@
+{
+  "name": "LITEWALLS",
+  "description": "Curated 4K Ultra HD wallpaper gallery with a connected live admin studio for wallpapers, categories, branding, backgrounds, and security.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
